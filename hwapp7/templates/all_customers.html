@@ -1,0 +1,9 @@
+<h2>All Customers</h2>
+
+<ul>
+    {% for customer in customers %}
+        <li>{{ customer.name }} - {{ customer.email }}</li>
+    {% empty %}
+        <li>No customers found</li>
+    {% endfor %}
+</ul>

@@ -1,0 +1,9 @@
+<h2>Customers with @example.com Email</h2>
+
+<ul>
+    {% for customer in customers %}
+        <li>{{ customer.name }} - {{ customer.email }}</li>
+    {% empty %}
+        <li>No matching customers</li>
+    {% endfor %}
+</ul>
